@@ -1,5 +1,7 @@
 # SlothGeo
 
+> **Licença proprietária de consulta:** permite apenas leitura humana pela interface do GitHub; outros usos exigem autorização prévia e expressa. Consulte [LICENSE](LICENSE). Para este repositório público, ela preserva os direitos limitados concedidos separadamente pelos Termos do GitHub (seção 5).
+
 API de medição e análise geométrica de terrenos, combinando ferramentas de geometria/geoprocessamento, entradas documentais e integrações Google Maps com o agente de Cálculo da linha Sofiee.
 
 **Estado em 21/11/2026: preparação de casos de uso, requisitos derivados e organização inicial do trabalho para revisão de Pedro. Nenhuma API, extração visual ou integração está implementada.** O horário autorizado mais recente é 04h30 de America/Sao_Paulo. A orientação atual prioriza a base de planejamento; Pedro dará instruções posteriores para melhorá-la.
